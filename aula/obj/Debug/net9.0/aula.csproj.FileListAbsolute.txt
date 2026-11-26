@@ -1,0 +1,4 @@
+C:\Users\16908076601\Downloads\provaMatriz\aula\obj\Debug\net9.0\aula.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\16908076601\Downloads\provaMatriz\aula\obj\Debug\net9.0\aula.AssemblyInfoInputs.cache
+C:\Users\16908076601\Downloads\provaMatriz\aula\obj\Debug\net9.0\aula.AssemblyInfo.cs
+C:\Users\16908076601\Downloads\provaMatriz\aula\obj\Debug\net9.0\aula.csproj.CoreCompileInputs.cache
